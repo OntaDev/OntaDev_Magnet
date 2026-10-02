@@ -2,7 +2,7 @@
 name: Сборка проекта
 
 on:
-  push:
+  push  :
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]

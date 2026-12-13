@@ -48,6 +48,12 @@ public class MessageConfig extends YamlConfig {
     @SerializedName("plugin-reloaded")
     Message pluginReloaded = new Message("<#4B5563>[<#34D399>✔<#4B5563>] <#CBD5E1>Конфигурация плагина <#34D399>перезагружена");
 
+    @SerializedName("plugin-reload-in-progress")
+    Message pluginReloadInProgress = new Message("<#FBBF24>Конфигурация плагина уже перезагружается");
+
+    @SerializedName("plugin-reload-failed")
+    Message pluginReloadFailed = new Message("<#F87171>Не удалось перезагрузить конфигурацию плагина. Подробности в консоли сервера.");
+
     @SerializedName("plugin-reload-usage")
     Message pluginReloadUsage = new Message("<#6B7280>» <#F59E0B>/magnet reload <#4B5563>- <#CBD5E1>перезагружает конфигурацию");
 

@@ -6,7 +6,7 @@
 
     <groupId>com.ontadev</groupId>
     <artifactId>magnet</artifactId>
-    <version>0.0.1</version>
+    <version>0.0.2</version>
     <packaging>jar</packaging>
 
     <name>OntaDev_Magnet</name>
@@ -100,17 +100,7 @@
         <dependency>
             <groupId>com.ontadev</groupId>
             <artifactId>libs</artifactId>
-            <version>0.2.6</version>
-            <scope>provided</scope>
-        </dependency>
-
-
-
-        <!--> METRICS <!-->
-        <dependency>
-            <groupId>org.bstats</groupId>
-            <artifactId>bstats-bukkit</artifactId>
-            <version>3.0.2</version>
+            <version>0.2.15</version>
             <scope>provided</scope>
         </dependency>
 

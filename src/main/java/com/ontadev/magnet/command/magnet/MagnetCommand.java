@@ -7,6 +7,7 @@ package com.ontadev.magnet.command.magnet;
 import com.ontadev.libs.command.AbstractCommand;
 import com.ontadev.libs.ioc.annotation.stereotype.RegisterCommand;
 import com.ontadev.libs.message.Message;
+import com.ontadev.libs.util.MainThreadExecutor;
 import com.ontadev.magnet.config.Config;
 import com.ontadev.magnet.config.MessageConfig;
 import com.ontadev.magnet.menu.MagnetConfigMenu;
@@ -14,7 +15,6 @@ import com.ontadev.magnet.menu.MagnetItemMenu;
 import com.ontadev.magnet.service.MagnetService;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandSender;
-import org.bukkit.plugin.Plugin;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
@@ -26,14 +26,14 @@ public class MagnetCommand extends AbstractCommand {
             MagnetService magnetService,
             Config config,
             MessageConfig messageConfig,
-            Plugin plugin,
+            MainThreadExecutor mainThreadExecutor,
             MagnetConfigMenu configMenu,
             MagnetItemMenu itemMenu
     ) {
         this.registerSubCommand(new SubGive(magnetService, messageConfig));
         this.registerSubCommand(new SubEnchant(magnetService, messageConfig));
         this.registerSubCommand(new SubRemove(magnetService, messageConfig));
-        this.registerSubCommand(new SubReload(magnetService, config, messageConfig, plugin));
+        this.registerSubCommand(new SubReload(magnetService, config, messageConfig, mainThreadExecutor));
         this.registerSubCommand(new SubFilter(config, messageConfig));
         this.registerSubCommand(new SubMenu(configMenu, messageConfig));
         this.registerSubCommand(new SubEdit(magnetService, messageConfig, itemMenu));

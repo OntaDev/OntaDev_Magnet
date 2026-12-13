@@ -18,7 +18,6 @@ import org.bukkit.event.player.*;
 import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.plugin.Plugin;
-import org.bukkit.scheduler.BukkitRunnable;
 
 @Component
 @AutoListener
@@ -32,12 +31,7 @@ public class MagnetListener implements Listener {
     }
 
     private void verify(Player player) {
-        new BukkitRunnable() {
-            @Override
-            public void run() {
-                magnetService.verifyPlayer(player);
-            }
-        }.runTaskLater(plugin, 1);
+        plugin.getServer().getScheduler().runTaskLater(plugin, () -> magnetService.verifyPlayer(player), 1L);
     }
 
     @EventHandler

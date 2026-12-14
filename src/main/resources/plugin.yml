@@ -3,6 +3,6 @@ version: '${project.version}'
 main: com.ontadev.magnet.OntaDev_Magnet
 author: "OntaDev"
 api-version: '1.16'
-load: STARTUP
+load: POSTWORLD
 authors: [OntaDev]
 depend: [OntaDev_Libs]
